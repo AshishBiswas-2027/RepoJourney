@@ -1,0 +1,16 @@
+RepoJourney_PRD.md
+PROGRESS.md
+.env
+.local/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+node_modules/
+frontend/dist/
+.coverage
+*.tsbuildinfo
+pytest-cache-files-*/
+.notes/
+*.local.md
